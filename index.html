@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tagi -->
+    <title>Masaż kobido i relaksacyjny – [Miasto] | SOS Touch</title>
+    <meta name="description" content="Profesjonalny masaż kobido i relaksacyjny dla kobiet w [Miasto]. Odzyskaj spokój, energię i piękno skóry. Umów wizytę online w SOS Touch.">
+    
+    <!-- Style -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Czcionki Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+    
+    <!-- Ikony (Font Awesome) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <!-- Skrypty -->
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- Nagłówek i Nawigacja -->
+    <header class="header">
+        <div class="container header__container">
+            <a href="#" class="header__logo">SOS Touch</a>
+            <div class="header__actions">
+                <div class="language-switcher" role="navigation" aria-label="Wybierz język" data-i18n-attr="aria-label:language.label">
+                    <button type="button" class="language-switcher__btn language-switcher__btn--active" data-lang="pl" aria-pressed="true">Polski</button>
+                    <button type="button" class="language-switcher__btn" data-lang="en" aria-pressed="false">English</button>
+                    <button type="button" class="language-switcher__btn" data-lang="nl" aria-pressed="false">Nederlands</button>
+                </div>
+                <nav class="nav">
+                    <ul class="nav__list">
+                        <li class="nav__item"><a href="#o-mnie" class="nav__link" data-i18n="nav.about">O mnie</a></li>
+                        <li class="nav__item"><a href="#oferta" class="nav__link" data-i18n="nav.offer">Oferta</a></li>
+                        <li class="nav__item"><a href="#opinie" class="nav__link" data-i18n="nav.reviews">Opinie</a></li>
+                        <li class="nav__item"><a href="#blog" class="nav__link" data-i18n="nav.relaxZone">Strefa Relaksu</a></li>
+                        <li class="nav__item"><a href="#kontakt" class="nav__link" data-i18n="nav.contact">Kontakt</a></li>
+                        <li class="nav__item"><a href="#rezerwacja" class="btn btn--primary" data-i18n="nav.cta" data-i18n-attr="aria-label:nav.ctaAria">Zarezerwuj</a></li>
+                    </ul>
+                </nav>
+                <button class="header__toggle" aria-label="Otwórz menu" data-i18n-attr="aria-label:nav.toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Sekcja Hero -->
+        <section id="home" class="hero">
+            <div class="hero__content">
+                <h1 class="hero__title" data-i18n="hero.title">Odnajdź wewnętrzny spokój – masaż kobido i relaksacyjny w Antwerpii</h1>
+                <p class="hero__subtitle" data-i18n="hero.subtitle">W moim gabinecie każda kobieta odnajdzie chwilę dla siebie, ukojenie dla ciała i harmonię dla zmysłów. Pozwól sobie na luksus głębokiego relaksu.</p>
+                <div class="hero__cta">
+                    <a href="#rezerwacja" class="btn btn--primary" data-i18n="hero.primaryCta" data-i18n-attr="aria-label:hero.primaryCtaAria">Zarezerwuj wizytę</a>
+                    <a href="#oferta" class="btn btn--secondary" data-i18n="hero.secondaryCta">Kup voucher</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sekcja O Mnie -->
+        <section id="o-mnie" class="about section">
+            <div class="container about__container">
+                <div class="about__image">
+                    <img src="ja_w_pracy/1.JPG" alt="Właścicielka gabinetu SOS Touch podczas pracy" data-i18n-attr="alt:about.imageAlt">
+                </div>
+                <div class="about__content">
+                    <h2 class="section__title" data-i18n="about.heading">Zadbaj o ciało i duszę</h2>
+                    <p data-i18n="about.paragraph1">Nazywam się [Twoje Imię] i jestem certyfikowaną masażystką, dla której praca jest pasją. Moją misją jest tworzenie bezpiecznej przestrzeni, w której każda kobieta może poczuć się zaopiekowana. Wierzę, że dotyk ma uzdrawiającą moc, a regularny masaż to inwestycja w zdrowie, urodę i dobre samopoczucie.</p>
+                    <p data-i18n="about.paragraph2">Specjalizuję się w masażu kobido, który jest naturalną alternatywą dla medycyny estetycznej, oraz w masażach relaksacyjnych, które pomagają zredukować stres i napięcie.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sekcja Oferta -->
+        <section id="oferta" class="offer section">
+            <div class="container">
+                <h2 class="section__title text-center" data-i18n="offer.heading">Moja oferta masaży</h2>
+                <div class="offer__grid">
+                    <!-- Masaż Kobido -->
+                    <div class="offer-card">
+                        <img src="https://via.placeholder.com/400x300.png?text=Masaż+Kobido" alt="Masaż kobido w gabinecie SOS Touch w [Miasto]" class="offer-card__image">
+                        <div class="offer-card__content">
+                            <h3 class="offer-card__title" data-i18n="offer.kobido.title">Masaż Kobido</h3>
+                            <p class="offer-card__description" data-i18n="offer.kobido.description">Intensywny, liftingujący masaż twarzy, który stymuluje produkcję kolagenu, redukuje zmarszczki i poprawia owal twarzy. Prawdziwy rytuał piękna.</p>
+                            <p class="offer-card__details" data-i18n="offer.kobido.details">Czas: 75 min | Cena: 200 zł</p>
+                        </div>
+                    </div>
+                    <!-- Masaż Relaksacyjny -->
+                    <div class="offer-card">
+                        <img src="https://via.placeholder.com/400x300.png?text=Masaż+Relaksacyjny" alt="Masaż relaksacyjny pleców w gabinecie SOS Touch" class="offer-card__image">
+                        <div class="offer-card__content">
+                            <h3 class="offer-card__title" data-i18n="offer.relax.title">Masaż Relaksacyjny</h3>
+                            <p class="offer-card__description" data-i18n="offer.relax.description">Delikatny masaż całego ciała z użyciem ciepłych olejków, który rozluźnia mięśnie, redukuje stres i przywraca wewnętrzną równowagę. Idealny na zmęczenie.</p>
+                            <p class="offer-card__details" data-i18n="offer.relax.details">Czas: 60 min | Cena: 150 zł</p>
+                        </div>
+                    </div>
+                    <!-- Vouchery -->
+                    <div class="offer-card offer-card--voucher">
+                        <div class="offer-card__content">
+                            <h3 class="offer-card__title" data-i18n="offer.voucher.title">Pakiety & Vouchery</h3>
+                            <p class="offer-card__description" data-i18n="offer.voucher.description">Podaruj bliskiej osobie chwilę relaksu. Vouchery dostępne na dowolny masaż lub kwotę. Przygotowuję też indywidualne pakiety masaży.</p>
+                            <a href="#" class="btn btn--primary" aria-label="Kup voucher podarunkowy online" data-i18n="offer.voucher.cta" data-i18n-attr="aria-label:offer.voucher.ctaAria">Kup online</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sekcja Opinie -->
+        <section id="opinie" class="reviews section">
+            <div class="container">
+                <h2 class="section__title text-center" data-i18n="reviews.heading">Opinie moich klientek</h2>
+                <div class="reviews__grid">
+                    <blockquote class="review">
+                        <p data-i18n="reviews.quote1">"Polecam, polecam, polecam ! Byłam już kilka razy na masażu w sos touch, choć uczę jogi i na codzień rozluźniam innych to sama zawsze jestem w biegu i robię milion rzeczy na raz...ale czasem moje baterie się wyczerpują, a jak lece na 1 % baterii to słowo S.O.S jest tym czego potrzebuje najbardziej ! wybieram numer do Kasi i ja już wiem, że będę zaopiekowana w 100 %. Już na samą myśl że mogę naolejkowana, wymasowana, posiedzieć w kocykach pijąc herbatkę buzia mi się cieszy."</p>
+                        <footer data-i18n="reviews.quote1Footer">– Katarzyna Kasia Mazuś (opinia z Facebooka)</footer>
+                    </blockquote>
+                    <blockquote class="review">
+                        <p data-i18n="reviews.quote2">"💗Z calego serducha POLECAM Wam Kasie💗 Kasia jest pelna pozytywnej energi,ktora jak skorzystasz z jej uslug masażu wyjdziesz totalnie rozluzniona z calkowitym innym super dobrym humorem no i oczywiscie z tak sama super dobra energia jaka Kasia posiada,calej tej energi swojej niestety tobie nie odda,bo musi miec na inne swoje klientki,ale uwierz mi wyjdziesz totalnie odmieniona. Po wizycie u Kasi nikt i nic cie nie zdenerwuje. Jeszcze raz z całego serducha POLECAM 💖"</p>
+                        <footer data-i18n="reviews.quote2Footer">– Agnieszka Aga (opinia z Facebooka)</footer>
+                    </blockquote>
+                </div>
+                <div class="text-center">
+                    <a href="#" class="btn btn--secondary" target="_blank" rel="noopener noreferrer" data-i18n="reviews.addReview">Dodaj swoją opinię</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sekcja Blog -->
+        <section id="blog" class="blog section">
+            <div class="container">
+                <h2 class="section__title text-center" data-i18n="blog.heading">Blog – porady na stres i relaks</h2>
+                <div class="blog__grid">
+                    <article class="blog-post">
+                        <h3 class="blog-post__title" data-i18n="blog.post1.title">5 sposobów na wieczorny relaks po ciężkim dniu</h3>
+                        <p class="blog-post__excerpt" data-i18n="blog.post1.excerpt">Odkryj proste techniki, które pomogą Ci wyciszyć umysł i zrelaksować ciało przed snem. Twoje małe, domowe SPA...</p>
+                        <a href="#" class="blog-post__share" aria-label="Udostępnij artykuł na Facebooku" data-i18n-attr="aria-label:blog.shareAria"><i class="fab fa-facebook"></i> <span data-i18n="blog.share">Udostępnij</span></a>
+                    </article>
+                    <article class="blog-post">
+                        <h3 class="blog-post__title" data-i18n="blog.post2.title">Masaż kobido – dlaczego warto go spróbować?</h3>
+                        <p class="blog-post__excerpt" data-i18n="blog.post2.excerpt">Poznaj sekrety japońskiego liftingu twarzy. Dowiedz się, jakie korzyści przynosi regularne stosowanie masażu kobido i dla kogo jest on przeznaczony...</p>
+                        <a href="#" class="blog-post__share" aria-label="Udostępnij artykuł na Facebooku" data-i18n-attr="aria-label:blog.shareAria"><i class="fab fa-facebook"></i> <span data-i18n="blog.share">Udostępnij</span></a>
+                    </article>
+                    <article class="blog-post">
+                        <h3 class="blog-post__title" data-i18n="blog.post3.title">Jak olejki eteryczne wpływają na Twoje samopoczucie?</h3>
+                        <p class="blog-post__excerpt" data-i18n="blog.post3.excerpt">Aromaterapia to potężne narzędzie w walce ze stresem. Zobacz, które olejki wybrać, aby poprawić nastrój, dodać energii lub ułatwić zasypianie...</p>
+                        <a href="#" class="blog-post__share" aria-label="Udostępnij artykuł na Facebooku" data-i18n-attr="aria-label:blog.shareAria"><i class="fab fa-facebook"></i> <span data-i18n="blog.share">Udostępnij</span></a>
+                    </article>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Sekcja Instagram -->
+        <section id="instagram" class="instagram-widget section">
+            <div class="container text-center">
+                 <h2 class="section__title" data-i18n="instagram.heading">Znajdź mnie na Instagramie</h2>
+                 <!-- Komentarz: Tutaj wklej kod osadzający widget z Instagrama -->
+                 <div class="instagram-placeholder">
+                    <p data-i18n="instagram.placeholder">Miejsce na Twój widget z Instagrama.</p>
+                 </div>
+            </div>
+        </section>
+
+        <!-- Sekcja Kontakt i Rezerwacje -->
+        <section id="kontakt" class="contact section">
+            <div class="container">
+                <h2 class="section__title text-center" data-i18n="contact.heading">Kontakt i rezerwacje</h2>
+                <div class="contact__grid">
+                    <div class="contact__form-container">
+                        <form action="#" class="contact__form">
+                            <div class="form-group">
+                                <label for="name" data-i18n="contact.form.name">Imię</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email" data-i18n="contact.form.email">Email</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="message" data-i18n="contact.form.message">Wiadomość</label>
+                                <textarea id="message" name="message" rows="5" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn--primary" data-i18n="contact.form.submit">Wyślij</button>
+                        </form>
+                    </div>
+                    <div id="rezerwacja" class="contact__info">
+                        <h3 data-i18n="contact.booking.title">Umów się na wizytę</h3>
+                        <p data-i18n="contact.booking.description">Rezerwacje przyjmuję głównie przez system Booksy. To najszybszy sposób na znalezienie dogodnego terminu.</p>
+                        <a href="#" class="btn btn--primary btn--full-width" target="_blank" rel="noopener noreferrer" data-i18n="contact.booking.cta" data-i18n-attr="aria-label:contact.booking.ctaAria">Zarezerwuj na Booksy</a>
+                        
+                        <h3 class="contact__info-title" data-i18n="contact.info.title">Dane kontaktowe</h3>
+                        <ul class="contact__list">
+                            <li><i class="fas fa-phone"></i><a href="tel:0466073831">0466 07 38 31</a></li>
+                            <li><i class="fas fa-envelope"></i><a href="mailto:massagetherapysostouch@gmail.com">massagetherapysostouch@gmail.com</a></li>
+                        </ul>
+
+                        <h3 class="contact__info-title" data-i18n="contact.social.title">Znajdź mnie w social media</h3>
+                        <div class="contact__socials">
+                            <a href="https://www.facebook.com/sostouch" target="_blank" rel="noopener noreferrer" aria-label="Profil SOS Touch na Facebooku" data-i18n-attr="aria-label:contact.social.facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Profil SOS Touch na Instagramie" data-i18n-attr="aria-label:contact.social.instagram"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Mapa Google -->
+                <div class="contact__map">
+                    <!-- Komentarz: Tutaj wklej kod osadzający mapę Google -->
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1700!2d4.4510387!3d51.2089596!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sMonseigneur+van+Goethemplein+18%2C+2140+Antwerpen!5e0!3m2!1spl!2spl!4v1678888888888!5m2!1spl!2spl" 
+                        width="100%" 
+                        height="450" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy"
+                        title="Mapa z lokalizacją gabinetu SOS Touch" data-i18n-attr="title:contact.mapTitle">
+                    </iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Stopka -->
+    <footer class="footer">
+        <div class="container text-center">
+            <p data-i18n="footer.copy" data-i18n-type="html">&copy; 2025 SOS Touch – Masaże Kobido &amp; Relaksacyjne. Wszelkie prawa zastrzeżone.</p>
+            <p data-i18n="footer.credit">Projekt i wykonanie: mąż Adam :) </p>
+        </div>
+    </footer>
+
+</body>
+</html>
